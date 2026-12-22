@@ -1,4 +1,4 @@
-# quantum-time
+# Quantum-time for publication on International Journal of Theoretical Physics
 
 Simulation code and data for the manuscript
 
