@@ -1,0 +1,615 @@
+{
+  "T1": {
+    "platform": {
+      "name": "27Al+",
+      "mass_u": 27.0,
+      "wc_hz": 1121000000000000.0,
+      "eps_m": 3.288756787026879e-18,
+      "eps_c": 1.8433481791285652e-10,
+      "eps_m_wc": 0.023164196390233694
+    },
+    "trap_mhz": 20.0,
+    "gate": {
+      "r": 2.26,
+      "t": 1.0,
+      "N": 600,
+      "V_numerical": 0.9396452232480099,
+      "V_numerical_N60_diagnostic": 0.980524542333599,
+      "V_exact_analytic": 0.9396451055461419,
+      "V_approx_analytic": 0.9293074539193577,
+      "paper_headline": 0.93,
+      "gate_window": [
+        0.925,
+        0.935
+      ],
+      "V_num_minus_exact": 1.1770186802984028e-07,
+      "P_n_gt_40": 0.1895964600714473,
+      "P_n_gt_60": 0.10741408835387363,
+      "P_n_gt_80": 0.06275658784552696,
+      "P_n_gt_150": 0.010714875804487854
+    },
+    "convergence_squeezed": [
+      {
+        "N": 40,
+        "V": 0.9905034017998133,
+        "phase": 0.15349474191301626,
+        "dV_vs_exact": 0.05085829625367144
+      },
+      {
+        "N": 60,
+        "V": 0.980524542333599,
+        "phase": 0.19475510135684385,
+        "dV_vs_exact": 0.04087943678745709
+      },
+      {
+        "N": 80,
+        "V": 0.9702755033785145,
+        "phase": 0.21931195944669213,
+        "dV_vs_exact": 0.030630397832372647
+      },
+      {
+        "N": 120,
+        "V": 0.9542135700476415,
+        "phase": 0.24059778715801644,
+        "dV_vs_exact": 0.014568464501499623
+      },
+      {
+        "N": 200,
+        "V": 0.9414867050494424,
+        "phase": 0.2458791014929495,
+        "dV_vs_exact": 0.0018415995033005395
+      },
+      {
+        "N": 400,
+        "V": 0.9396226185588731,
+        "phase": 0.24443052369340929,
+        "dV_vs_exact": -2.2486987268810488e-05
+      }
+    ],
+    "convergence_ground": [
+      {
+        "N": 40,
+        "V": 1.0,
+        "phase": 0.0057910490975584235
+      },
+      {
+        "N": 60,
+        "V": 1.0,
+        "phase": 0.0057910490975584235
+      },
+      {
+        "N": 80,
+        "V": 1.0,
+        "phase": 0.0057910490975584235
+      }
+    ],
+    "shifts": {
+      "vSODS_measured": -8.221891967567194e-19,
+      "vSODS_predicted": -8.221891967567197e-19,
+      "vSODS_rel_err": 3.5136619746119802e-16,
+      "SODS_fit_window_s": [
+        0.0,
+        0.2
+      ],
+      "SODS_measured_nbar5": -9.043640861319632e-18,
+      "SODS_predicted_nbar5": -9.044081164323917e-18,
+      "sqSODS_fit_window_s": [
+        0.0,
+        0.1
+      ],
+      "sqSODS_total_measured_r2.26": -3.77253634702515e-17,
+      "sqSODS_total_predicted": -3.775759468647862e-17,
+      "sqSODS_component_predicted": -3.69354054897219e-17
+    },
+    "eq1_check": {
+      "V_eq1_numerical": 0.9396453156399371,
+      "V_eq6_leading": 0.9396452232480099,
+      "V_C8_analytic": 1.0,
+      "phase_eq1": 0.24442464684167084,
+      "phase_C8": -0.011582095163967304,
+      "phase_C10_leading": -0.005791049097558423,
+      "qSODS_visibility_scale_eps_c_sq_16": 2.123707818435373e-21
+    },
+    "gate_checks": {
+      "V_converged_to_exact": true,
+      "V_approx_matches_paper_0.93": true,
+      "vSODS_rel_err_lt_1e-3": true,
+      "sqSODS_first_order_within_5pct": true
+    },
+    "gate_pass": true
+  },
+  "T2": {
+    "ground": {
+      "max_dev_quantum_vs_classical": 0.0
+    },
+    "squeezed_r2.26": {
+      "max_dev_quantum_vs_classical": 2.7987562351936702e-14
+    },
+    "coherent_alpha3": {
+      "max_dev_quantum_vs_classical": 1.1226435567921847e-15
+    },
+    "fock_superposition_0_10": {
+      "max_dev_quantum_vs_classical": 2.237726045655905e-16
+    },
+    "thermal_nbar0.5": {
+      "max_dev_quantum_vs_classical": 0.0
+    },
+    "thermal_nbar5": {
+      "max_dev_quantum_vs_classical": 0.0
+    },
+    "fock_mixture": {
+      "max_dev_quantum_vs_classical": 0.0
+    },
+    "machine_precision_threshold": 1e-12,
+    "all_classically_simulable": true,
+    "continuum_match_note": "The classical model's 2rho_eg is the characteristic function of the proper-time label distribution P(tau); the quantum reduced coherence IS that same characteristic function (the e-block propagator is diagonal in the Fock basis). Hence the match is exact for ANY measure, discrete or continuous \u2014 the level-1 signal lies in CPTH by construction (Zeng Prop.1-2)."
+  },
+  "T3": {
+    "W1_n0_1": {
+      "n0": 1,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.0057910490975584235,
+      "Z_postselected": -1.6768218547808007e-05,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -1.6768218547808007e-05,
+      "p_success": 0.9999832320626206,
+      "visibility_ArmA": 0.9999832319220364,
+      "phi_plus": "(0.9999161612971834+0.011581645044912457j)",
+      "abs_phi": 0.9999832319220364,
+      "U_plus_angle": 0.011582098195116847,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.01737314729267527
+    },
+    "W1_n0_2": {
+      "n0": 2,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.011582098195116847,
+      "Z_postselected": -6.707399882703996e-05,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -6.707399882703996e-05,
+      "p_success": 0.9999329304997926,
+      "visibility_ArmA": 0.9999329282504827,
+      "phi_plus": "(0.9997820290445658+0.017371108171789544j)",
+      "abs_phi": 0.9999329282504827,
+      "U_plus_angle": 0.017373147292675275,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.028955245487792117
+    },
+    "W1_n0_5": {
+      "n0": 5,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.028955245487792117,
+      "Z_postselected": -0.00041926168624828344,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -0.00041926168624828344,
+      "p_success": 0.9995809140204461,
+      "visibility_ArmA": 0.9995808261670951,
+      "phi_plus": "(0.9989774874135402+0.034724741637950536j)",
+      "abs_phi": 0.9995808261670951,
+      "U_plus_angle": 0.03474629458535054,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.06370154007314266
+    },
+    "W1_n0_10": {
+      "n0": 10,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.05791049097558423,
+      "Z_postselected": -0.0016777489807039275,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -0.0016777489807039275,
+      "p_success": 0.9983250611462506,
+      "visibility_ArmA": 0.9983236560817846,
+      "phi_plus": "(0.9962987990432743+0.06355175306339471j)",
+      "abs_phi": 0.9983236560817846,
+      "U_plus_angle": 0.06370154007314266,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.12161203104872689
+    },
+    "W1_n0_20": {
+      "n0": 20,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.11582098195116847,
+      "Z_postselected": -0.00672219826921714,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -0.00672219826921714,
+      "p_success": 0.9933226879463132,
+      "visibility_ArmA": 0.9933002445850028,
+      "phi_plus": "(0.9859640926897975+0.1204997253897736j)",
+      "abs_phi": 0.9933002445850028,
+      "U_plus_angle": 0.12161203104872688,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.23743301299989536
+    },
+    "W1_n0_23": {
+      "n0": 23,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.13319412924384375,
+      "Z_postselected": -0.008896455695617946,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -0.008896455695617946,
+      "p_success": 0.9911819933102213,
+      "visibility_ArmA": 0.9911427680311463,
+      "phi_plus": "(0.9815852751239518+0.13731108578799708j)",
+      "abs_phi": 0.9911427680311463,
+      "U_plus_angle": 0.13898517834140214,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.2721793075852459
+    },
+    "W1_n0_30": {
+      "n0": 30,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.1737314729267527,
+      "Z_postselected": -0.01516668184138623,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -0.01516668184138623,
+      "p_success": 0.9850599097540556,
+      "visibility_ArmA": 0.9849466074402771,
+      "phi_plus": "(0.969117592871314+0.1758718587364711j)",
+      "abs_phi": 0.9849466074402771,
+      "U_plus_angle": 0.17952252202431113,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.35325399495106385
+    },
+    "W1_n0_50": {
+      "n0": 50,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.2895524548779212,
+      "Z_postselected": -0.04249391663417439,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -0.04249391663417439,
+      "p_success": 0.9592382114119462,
+      "visibility_ArmA": 0.9583717560654073,
+      "phi_plus": "(0.916876382376788+0.2789518278548225j)",
+      "abs_phi": 0.9583717560654073,
+      "U_plus_angle": 0.2953435039754796,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.5848959588534007
+    },
+    "choi_separation": {
+      "n0": 10,
+      "t": 1.0,
+      "postselected_channel_trace": 1.9966501222925015,
+      "min_choi_distance_to_hull": 0.9974900526418333,
+      "best_hull_weights": [
+        0.5,
+        0.5
+      ],
+      "U_plus_angle": 0.06370154007314266,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.12161203104872689,
+      "angle_separation_from_A": 0.05791049097558423,
+      "angle_separation_from_B": 0.05791049097558423,
+      "unitary_part_separated": true,
+      "note": "conditioned channel E+(rho)=K+rhoK+dag has ONE Kraus operator; its unitary part rotates by the AVERAGE history angle beta(n0+1), distinct from both history angles beta and beta(2n0+1) => rank-1 channel outside conv{V_A,V_B} (Zeng Thm 1 Choi-rank separation). The subnormalized Choi also differs from any trace-1 hull element (trace separation)."
+    },
+    "W3_sorci_0_2": {
+      "n0": 2,
+      "t": 1.0,
+      "beta": 0.0057910490975584235,
+      "theta": 0.011582098195116847,
+      "Z_postselected": -6.707399882703996e-05,
+      "Z_classical_boundary": 0.0,
+      "witness_signal": -6.707399882703996e-05,
+      "p_success": 0.9999329304997926,
+      "visibility_ArmA": 0.9999329282504827,
+      "phi_plus": "(0.9997820290445658+0.017371108171789544j)",
+      "abs_phi": 0.9999329282504827,
+      "U_plus_angle": 0.017373147292675275,
+      "angle_A": 0.0057910490975584235,
+      "angle_B": 0.028955245487792117
+    },
+    "t_sweep_n0_10": [
+      {
+        "t": 0.05,
+        "theta": 0.0028955245487792118,
+        "signal": -4.192037063968416e-06,
+        "p_succ": 0.9999958079805091,
+        "V_ArmA": 0.9999958079717226,
+        "N_3sigma": 512146374151.5185
+      },
+      {
+        "t": 0.1,
+        "theta": 0.0057910490975584235,
+        "signal": -1.6768218547808007e-05,
+        "p_succ": 0.9999832320626206,
+        "V_ArmA": 0.9999832319220364,
+        "N_3sigma": 32009282569.800587
+      },
+      {
+        "t": 0.2,
+        "theta": 0.011582098195116847,
+        "signal": -6.707399882715101e-05,
+        "p_succ": 0.9999329304997924,
+        "V_ArmA": 0.9999329282504826,
+        "N_3sigma": 2000613709.0348036
+      },
+      {
+        "t": 0.5,
+        "theta": 0.028955245487792117,
+        "signal": -0.00041926168624828344,
+        "p_succ": 0.9995809140204461,
+        "V_ArmA": 0.9995808261670951,
+        "N_3sigma": 51221725.08628284
+      },
+      {
+        "t": 1.0,
+        "theta": 0.05791049097558423,
+        "signal": -0.0016777489807039275,
+        "p_succ": 0.9983250611462506,
+        "V_ArmA": 0.9983236560817846,
+        "N_3sigma": 3202702.2783457297
+      },
+      {
+        "t": 1.5,
+        "theta": 0.08686573646337636,
+        "signal": -0.0037775644300019054,
+        "p_succ": 0.9962366518600692,
+        "V_ArmA": 0.9962295436896752,
+        "N_3sigma": 633076.5590022352
+      },
+      {
+        "t": 2.0,
+        "theta": 0.11582098195116847,
+        "signal": -0.00672219826921714,
+        "p_succ": 0.9933226879463132,
+        "V_ArmA": 0.9933002445850028,
+        "N_3sigma": 200506.99070233188
+      }
+    ],
+    "platform_Al27_n0_23": {
+      "eps_m": 3.288756787026879e-18,
+      "theta": 0.13319412924384375,
+      "signal": -0.008896455695617946,
+      "p_succ": 0.9911819933102213,
+      "N_3sigma": 114724.20719312414
+    },
+    "platform_B10_n0_23": {
+      "eps_m": 8.879643324972573e-18,
+      "theta": 0.3589825358469448,
+      "signal": -0.06577256245047504,
+      "p_succ": 0.9382864930400838,
+      "N_3sigma": 2217.264588013984
+    }
+  },
+  "T3b_P4": {
+    "revealing_n0_10": {
+      "beta": 0.0057910490975584235,
+      "phase_0": "(0.9999832319220364+0.005791016729267987j)",
+      "phase_n0": "(0.9926143661645122+0.12131248939752144j)",
+      "relative_phase": 0.11582098195116847,
+      "Z_ensemble": 0.0,
+      "rho_offdiag": "(0.49814939952163706-0.03177587653169735j)",
+      "classically_simulable": true
+    },
+    "erasing_n0_10": {
+      "Z_post": -0.0016777489807039275,
+      "signal": -0.0016777489807039275,
+      "theta": 0.05791049097558423,
+      "p_succ": 0.9983250611462506
+    },
+    "partial_erasure_leak": [
+      {
+        "eta": 1.0,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.0016777489807039974,
+        "leak": 0.0,
+        "leak_magnitude": 0.0,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.99,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.0016609714908969574,
+        "leak": 1.6777489807039917e-05,
+        "leak_magnitude": 1.6777489807039917e-05,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.95,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.0015938615316687973,
+        "leak": 8.388744903520002e-05,
+        "leak_magnitude": 8.388744903520002e-05,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.9,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.0015099740826335977,
+        "leak": 0.0001677748980703996,
+        "leak_magnitude": 0.0001677748980703996,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.75,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.0012583117355279981,
+        "leak": 0.00041943724517599923,
+        "leak_magnitude": 0.00041943724517599923,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.5,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.0008388744903519987,
+        "leak": 0.0008388744903519987,
+        "leak_magnitude": 0.0008388744903519987,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.25,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.00041943724517599934,
+        "leak": 0.0012583117355279981,
+        "leak_magnitude": 0.0012583117355279981,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.1,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": -0.00016777489807039974,
+        "leak": 0.0015099740826335975,
+        "leak_magnitude": 0.0015099740826335975,
+        "theta": 0.05791049097558423
+      },
+      {
+        "eta": 0.0,
+        "Z_erase_clean": -0.0016777489807039974,
+        "Z_reveal": 0.0,
+        "Z_partial": 0.0,
+        "leak": 0.0016777489807039974,
+        "leak_magnitude": 0.0016777489807039974,
+        "theta": 0.05791049097558423
+      }
+    ],
+    "leak_scaling": {
+      "imbalance_leak_form": "|leak| = (1-eta)*theta^2/2  (quadratic in eps_m wc t n0)",
+      "underlying_time_advance_phase": "theta = eps_m wc n0 t/4  (LINEAR in eps_m wc t, the registered P4 anomaly scale)",
+      "note": "the partial-erasure leak carries the LINEAR-in-coupling time-advance anomaly (theta), but its effect on the IMBALANCE observable is second order ((1-eta)*theta^2/2) because the revealing mixture has zero mean imbalance."
+    },
+    "squeezed_time_advance": [
+      {
+        "r": 0.5,
+        "nbar_squeezed": 0.2715403174076219,
+        "mean_rel_phase": 0.0031450066201482735,
+        "mean_phase_over_eps_wc_t": 0.13577015870381096,
+        "coth_r": 2.163953413738653,
+        "registered_guess_factor_coth_r": 2.163953413738653,
+        "actual_factor_sinh2_over_2": 0.13577015870381096
+      },
+      {
+        "r": 1.0,
+        "nbar_squeezed": 1.3810978455418155,
+        "mean_rel_phase": 0.015996010864129627,
+        "mean_phase_over_eps_wc_t": 0.6905489227709077,
+        "coth_r": 1.3130352854993315,
+        "registered_guess_factor_coth_r": 1.3130352854993315,
+        "actual_factor_sinh2_over_2": 0.6905489227709077
+      },
+      {
+        "r": 1.5,
+        "nbar_squeezed": 4.533830997888882,
+        "mean_rel_phase": 0.05251127581761363,
+        "mean_phase_over_eps_wc_t": 2.266915498944441,
+        "coth_r": 1.1047913929825117,
+        "registered_guess_factor_coth_r": 1.1047913929825117,
+        "actual_factor_sinh2_over_2": 2.266915498944441
+      },
+      {
+        "r": 2.26,
+        "nbar_squeezed": 22.461621750456327,
+        "mean_rel_phase": 0.26015270873535756,
+        "mean_phase_over_eps_wc_t": 11.230810875228164,
+        "coth_r": 1.0220177996789424,
+        "registered_guess_factor_coth_r": 1.0220177996789424,
+        "actual_factor_sinh2_over_2": 11.230810875228164
+      },
+      {
+        "r": 3.0,
+        "nbar_squeezed": 100.35781806122796,
+        "mean_rel_phase": 1.1623541034328133,
+        "mean_phase_over_eps_wc_t": 50.17890903061398,
+        "coth_r": 1.0049698233136892,
+        "registered_guess_factor_coth_r": 1.0049698233136892,
+        "actual_factor_sinh2_over_2": 50.17890903061398
+      }
+    ],
+    "coth_adjudication": {
+      "registered_guess": "effective time advance ~ eps_m*omega*t*coth(r)",
+      "computed_mean_branch_revealing_advance": "eps_m*omega*t*sinh^2(r)/2  (scales with MEAN PHONON NUMBER <n>_S=sinh^2 r)",
+      "verdict": "REFINED/REFUTED: the mean branch-revealing time advance scales as sinh^2(r) (mean phonon number), NOT coth(r). At r=2.26: sinh^2(r)/2 = 11.2 vs coth(r) = 1.022 \u2014 differ by ~11x. The coth(r) form corresponds to a specific weak-value AMPLIFICATION protocol (near-orthogonal postselection), a distinct follow-up; the straightforward branch-revealing advance tracks <n>_S."
+    }
+  },
+  "T4": {
+    "heating_threshold_gamma": 0.1467799267622069,
+    "erasure_threshold_eta": 0.5,
+    "phase_threshold_sigma_phi": 1.6155980984398746,
+    "readout_threshold_eps": 0.3514255501080684,
+    "nominal_budget_point": {
+      "theta": 0.05791049097558423,
+      "base_signal": -0.0016768124825166115,
+      "signal_degraded": -0.0009967492827185054,
+      "C_heat": 0.6065306597126334,
+      "clock_coh": 0.9999500012499791,
+      "p_succ": 0.9983250611462506,
+      "N_3sigma": 9073997.857709931
+    }
+  },
+  "T5": {
+    "theta1_Al27_n0_10": {
+      "theta_1_per_s": 0.05791049097558423,
+      "max_coherence_time_s": 17.26802835122935
+    },
+    "theta1_Al27_n0_23": {
+      "theta_1_per_s": 0.13319412924384375,
+      "max_coherence_time_s": 7.507838413577978
+    },
+    "theta1_B10_n0_10": {
+      "theta_1_per_s": 0.15607936341171513,
+      "max_coherence_time_s": 6.406996915807136
+    },
+    "theta1_B10_n0_23": {
+      "theta_1_per_s": 0.3589825358469448,
+      "max_coherence_time_s": 2.7856508329596243
+    },
+    "gamma_max_Al_n0_10": 0.05791049097558423,
+    "certification_horizon": {
+      "condition": "Gamma < theta_1 = eps_m wc n0 / 4  (and a time-scan / Gamma-calibration to remove the linear damping bias)",
+      "Al27_n0_10_gamma_max_per_s": 0.05791049097558423,
+      "Al27_n0_10_min_coherence_s": 17.26802835122935,
+      "biological_gamma_range_per_s": [
+        1.0,
+        1000000000000.0
+      ],
+      "biological_verdict": "FAR beyond horizon -> certified witness impossible in biological systems"
+    }
+  },
+  "verdicts": {
+    "P1": {
+      "prediction": "level-1 (visibility) signal is exactly reproducible by a classical random proper-time history",
+      "result": "max|quantum-classical| dev = 2.80e-14 (<1e-12)",
+      "verdict": "CONFIRMED"
+    },
+    "P2": {
+      "prediction": "witness active only in partial-distinguishability regime; signal scales with eps_m*omega*t (registered as LINEAR)",
+      "result": "signal = -1.678e-03 ~ -theta^2/2 (theta=0.058); CHANNEL-level separation confirmed (Choi dist=0.997, unitary angle = average of history angles)",
+      "verdict": "CONFIRMED (structure) / CORRECTED (scaling): signal is QUADRATIC in theta=eps_m wc n0 t/4, not linear; but it is linear in eps_m*omega*t*n0 at fixed n0, and the regime claim holds."
+    },
+    "P3": {
+      "prediction": "motional heating >~ 0.3-0.5 quanta kills the witness",
+      "result": "heating threshold gamma* = 0.147 quanta/s (n0=10,t=1s,N=1e8); budget gamma*n0*t <~ 1.5",
+      "verdict": "CONFIRMED (heating is binding) / REFINED: threshold is ~0.15 quanta/s (stricter than 0.3-0.5); erasure/laser-phase/readout are all tolerant (no hard threshold)."
+    },
+    "P4": {
+      "prediction": "branch-revealing postselection shows weak-value time advance ~ eps_m*omega*t*coth(r); strict-erasure witness immune; partial erasure leaks anomaly ~ (1-eta)*eps_m*omega*t",
+      "result": "revealing ensemble imbalance = 0.0e+00 (= classical boundary 0, certifies nothing); erasing witness = -1.68e-03 (certifies); partial-erasure leak = (1-eta)*theta^2/2; mean branch-revealing advance at r=2.26 = eps_m*omega*t*sinh^2(r)/2 = 11.2 (tracks <n>_S), NOT coth(r)=1.02",
+      "verdict": "CONFIRMED (core: revealing does NOT certify, erasing does, partial erasure leaks) / REFINED (the mean branch-revealing time advance scales as sinh^2(r) ~ <n>_S, not coth(r); the coth(r) form is a distinct weak-value-amplification protocol)."
+    },
+    "P5": {
+      "prediction": "the witness CERTIFIES nonclassical proper-time histories but does NOT adjudicate interpretation (no steps toward explaining quantum time)",
+      "result": "T2+T3 establish exactly this: visibility is classically simulable (certifies nothing); the erasure+postselection witness lies outside CPTH (certifies) yet remains a channel-level statement (no ontological adjudication).",
+      "verdict": "CONFIRMED"
+    },
+    "P6": {
+      "prediction": "witness survives only in the low-dissipation regime (registered as omega*t <~ 1/Gamma)",
+      "result": "correct horizon: Gamma < theta_1 = eps_m wc n0/4 = 0.058/s (coherence > 17s); damping bias (-Gamma t/2) is degenerate with the witness and needs time-scan/calibration; biological Gamma (1-1e12 /s) far beyond horizon",
+      "verdict": "SUPERSEDED/WITHDRAWN (original: CONFIRMED low-dissipation / CORRECTED horizon Gamma < eps_m wc n0/4). The 'dissipative horizon' framing was withdrawn; dissipative.py is superseded by master.py (see section 7)."
+    }
+  }
+}

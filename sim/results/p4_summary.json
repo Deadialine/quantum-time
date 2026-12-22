@@ -1,0 +1,157 @@
+{
+  "revealing_n0_10": {
+    "beta": 0.0057910490975584235,
+    "phase_0": "(0.9999832319220364+0.005791016729267987j)",
+    "phase_n0": "(0.9926143661645122+0.12131248939752144j)",
+    "relative_phase": 0.11582098195116847,
+    "Z_ensemble": 0.0,
+    "rho_offdiag": "(0.49814939952163706-0.03177587653169735j)",
+    "classically_simulable": true
+  },
+  "erasing_n0_10": {
+    "Z_post": -0.0016777489807039275,
+    "signal": -0.0016777489807039275,
+    "theta": 0.05791049097558423,
+    "p_succ": 0.9983250611462506
+  },
+  "partial_erasure_leak": [
+    {
+      "eta": 1.0,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.0016777489807039974,
+      "leak": 0.0,
+      "leak_magnitude": 0.0,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.99,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.0016609714908969574,
+      "leak": 1.6777489807039917e-05,
+      "leak_magnitude": 1.6777489807039917e-05,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.95,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.0015938615316687973,
+      "leak": 8.388744903520002e-05,
+      "leak_magnitude": 8.388744903520002e-05,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.9,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.0015099740826335977,
+      "leak": 0.0001677748980703996,
+      "leak_magnitude": 0.0001677748980703996,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.75,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.0012583117355279981,
+      "leak": 0.00041943724517599923,
+      "leak_magnitude": 0.00041943724517599923,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.5,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.0008388744903519987,
+      "leak": 0.0008388744903519987,
+      "leak_magnitude": 0.0008388744903519987,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.25,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.00041943724517599934,
+      "leak": 0.0012583117355279981,
+      "leak_magnitude": 0.0012583117355279981,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.1,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": -0.00016777489807039974,
+      "leak": 0.0015099740826335975,
+      "leak_magnitude": 0.0015099740826335975,
+      "theta": 0.05791049097558423
+    },
+    {
+      "eta": 0.0,
+      "Z_erase_clean": -0.0016777489807039974,
+      "Z_reveal": 0.0,
+      "Z_partial": 0.0,
+      "leak": 0.0016777489807039974,
+      "leak_magnitude": 0.0016777489807039974,
+      "theta": 0.05791049097558423
+    }
+  ],
+  "leak_scaling": {
+    "imbalance_leak_form": "|leak| = (1-eta)*theta^2/2  (quadratic in eps_m wc t n0)",
+    "underlying_time_advance_phase": "theta = eps_m wc n0 t/4  (LINEAR in eps_m wc t, the registered P4 anomaly scale)",
+    "note": "the partial-erasure leak carries the LINEAR-in-coupling time-advance anomaly (theta), but its effect on the IMBALANCE observable is second order ((1-eta)*theta^2/2) because the revealing mixture has zero mean imbalance."
+  },
+  "squeezed_time_advance": [
+    {
+      "r": 0.5,
+      "nbar_squeezed": 0.2715403174076219,
+      "mean_rel_phase": 0.0031450066201482735,
+      "mean_phase_over_eps_wc_t": 0.13577015870381096,
+      "coth_r": 2.163953413738653,
+      "registered_guess_factor_coth_r": 2.163953413738653,
+      "actual_factor_sinh2_over_2": 0.13577015870381096
+    },
+    {
+      "r": 1.0,
+      "nbar_squeezed": 1.3810978455418155,
+      "mean_rel_phase": 0.015996010864129627,
+      "mean_phase_over_eps_wc_t": 0.6905489227709077,
+      "coth_r": 1.3130352854993315,
+      "registered_guess_factor_coth_r": 1.3130352854993315,
+      "actual_factor_sinh2_over_2": 0.6905489227709077
+    },
+    {
+      "r": 1.5,
+      "nbar_squeezed": 4.533830997888882,
+      "mean_rel_phase": 0.05251127581761363,
+      "mean_phase_over_eps_wc_t": 2.266915498944441,
+      "coth_r": 1.1047913929825117,
+      "registered_guess_factor_coth_r": 1.1047913929825117,
+      "actual_factor_sinh2_over_2": 2.266915498944441
+    },
+    {
+      "r": 2.26,
+      "nbar_squeezed": 22.461621750456327,
+      "mean_rel_phase": 0.26015270873535756,
+      "mean_phase_over_eps_wc_t": 11.230810875228164,
+      "coth_r": 1.0220177996789424,
+      "registered_guess_factor_coth_r": 1.0220177996789424,
+      "actual_factor_sinh2_over_2": 11.230810875228164
+    },
+    {
+      "r": 3.0,
+      "nbar_squeezed": 100.35781806122796,
+      "mean_rel_phase": 1.1623541034328133,
+      "mean_phase_over_eps_wc_t": 50.17890903061398,
+      "coth_r": 1.0049698233136892,
+      "registered_guess_factor_coth_r": 1.0049698233136892,
+      "actual_factor_sinh2_over_2": 50.17890903061398
+    }
+  ],
+  "coth_adjudication": {
+    "registered_guess": "effective time advance ~ eps_m*omega*t*coth(r)",
+    "computed_mean_branch_revealing_advance": "eps_m*omega*t*sinh^2(r)/2  (scales with MEAN PHONON NUMBER <n>_S=sinh^2 r)",
+    "verdict": "REFINED/REFUTED: the mean branch-revealing time advance scales as sinh^2(r) (mean phonon number), NOT coth(r). At r=2.26: sinh^2(r)/2 = 11.2 vs coth(r) = 1.022 \u2014 differ by ~11x. The coth(r) form corresponds to a specific weak-value AMPLIFICATION protocol (near-orthogonal postselection), a distinct follow-up; the straightforward branch-revealing advance tracks <n>_S."
+  }
+}

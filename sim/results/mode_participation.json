@@ -1,0 +1,158 @@
+{
+  "checks": {
+    "g1_freq_com_mhz": 2.6999999999999997,
+    "g1_freq_str_mhz": 4.800000000000001,
+    "g1_pass": true,
+    "g2_bare_ratio": 0.9623068908133228,
+    "g2_sqrt_m2_m1": 0.9623068908133229,
+    "g2_pass": true,
+    "g3_sum_shares": 1.0,
+    "g3_pass": true,
+    "g4_eig_com": 0.5369765743562017,
+    "g4_mass_com": 0.5192014851998081,
+    "g4_dev_com": 0.017775089156393586,
+    "g4_eig_str": 0.4630234256437984,
+    "g4_mass_str": 0.480798514800192,
+    "g4_dev_str": -0.017775089156393586,
+    "g4_pass": true,
+    "g5_small_angle_config": {
+      "n0": 2,
+      "t": 0.5,
+      "trap_mhz": 5.0
+    },
+    "g5_small_angle_ratios": {
+      "f_0.5370": 0.28834376973521714,
+      "f_0.4630": 0.21439063389879429,
+      "f_0.5000": 0.24999993443618818
+    },
+    "g5_nominal_ratios": {
+      "f_0.5370": 0.2882293263848487,
+      "f_0.4630": 0.21429669453174457
+    },
+    "g5_pass": true,
+    "g6_rows": [
+      {
+        "config": "single-ion",
+        "f": 1.0,
+        "sep": 0.0016777489807031486,
+        "p_plus": 0.9983250611462509,
+        "resid": 0.0012014189807031486,
+        "n_req": 6245706.303419956,
+        "verdict": "FEASIBLE(resid>0)"
+      },
+      {
+        "config": "COM-eig",
+        "f": 0.5369765743562017,
+        "sep": 0.0004835764585509351,
+        "p_plus": 0.9995166572746118,
+        "resid": 7.246458550935102e-06,
+        "n_req": 171475014562.5824,
+        "verdict": "resid>0 but N_req>N_max -> INFEASIBLE"
+      },
+      {
+        "config": "STR-eig",
+        "f": 0.4630234256437984,
+        "sep": 0.00035953606081868845,
+        "p_plus": 0.9996405931589005,
+        "resid": -0.00011679393918131157,
+        "n_req": Infinity,
+        "verdict": "INFEASIBLE(resid<0)"
+      },
+      {
+        "config": "mass-ratio-inphase",
+        "f": 0.5192014851998081,
+        "sep": 0.00045208673905988207,
+        "p_plus": 0.9995481175510023,
+        "resid": -2.4243260940117947e-05,
+        "n_req": Infinity,
+        "verdict": "INFEASIBLE(resid<0)"
+      },
+      {
+        "config": "mass-ratio-outphase",
+        "f": 0.480798514800192,
+        "sep": 0.00038767414142598254,
+        "p_plus": 0.9996124760915719,
+        "resid": -8.865585857401748e-05,
+        "n_req": Infinity,
+        "verdict": "INFEASIBLE(resid<0)"
+      }
+    ],
+    "g6_single_ion_resid": 0.0012014189807031486,
+    "g6_com_resid": 7.246458550935102e-06,
+    "g6_str_resid": -0.00011679393918131157,
+    "g6_str_infeasible": true,
+    "g6_massratio_wrong_verdict": true,
+    "g6_pass": true,
+    "ALL_PASS": true,
+    "f_com": 0.5369765743562017,
+    "f_str": 0.4630234256437984
+  },
+  "config": {
+    "m_al": 26.9815385,
+    "m_mg": 24.98583692,
+    "w_com_mhz": 2.7,
+    "w_str_mhz": 4.8,
+    "b_cal_t1": 0.00047633,
+    "n0": 10,
+    "t": 1.0,
+    "trap_mhz": 20.0
+  },
+  "modes": {
+    "k": 189.5507948060051,
+    "kC": 203.91069992920288,
+    "kC_over_k": 1.0757575569012747,
+    "freqs_mhz": [
+      2.6999999999999997,
+      4.800000000000001
+    ],
+    "f_al_com": 0.5369765743562017,
+    "f_al_str": 0.4630234256437984
+  },
+  "rows": [
+    {
+      "config": "single-ion",
+      "f": 1.0,
+      "sep": 0.0016777489807031486,
+      "p_plus": 0.9983250611462509,
+      "resid": 0.0012014189807031486,
+      "n_req": 6245706.303419956,
+      "verdict": "FEASIBLE(resid>0)"
+    },
+    {
+      "config": "COM-eig",
+      "f": 0.5369765743562017,
+      "sep": 0.0004835764585509351,
+      "p_plus": 0.9995166572746118,
+      "resid": 7.246458550935102e-06,
+      "n_req": 171475014562.5824,
+      "verdict": "resid>0 but N_req>N_max -> INFEASIBLE"
+    },
+    {
+      "config": "STR-eig",
+      "f": 0.4630234256437984,
+      "sep": 0.00035953606081868845,
+      "p_plus": 0.9996405931589005,
+      "resid": -0.00011679393918131157,
+      "n_req": Infinity,
+      "verdict": "INFEASIBLE(resid<0)"
+    },
+    {
+      "config": "mass-ratio-inphase",
+      "f": 0.5192014851998081,
+      "sep": 0.00045208673905988207,
+      "p_plus": 0.9995481175510023,
+      "resid": -2.4243260940117947e-05,
+      "n_req": Infinity,
+      "verdict": "INFEASIBLE(resid<0)"
+    },
+    {
+      "config": "mass-ratio-outphase",
+      "f": 0.480798514800192,
+      "sep": 0.00038767414142598254,
+      "p_plus": 0.9996124760915719,
+      "resid": -8.865585857401748e-05,
+      "n_req": Infinity,
+      "verdict": "INFEASIBLE(resid<0)"
+    }
+  ]
+}

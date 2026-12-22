@@ -1,0 +1,86 @@
+{
+  "nist_mhz": [
+    2.7,
+    4.8,
+    7.5
+  ],
+  "ref_mhz": [
+    20.0
+  ],
+  "G": 0.0485,
+  "dG": 0.0005,
+  "n0": 10,
+  "t_nominal": 1.0,
+  "Nmax": 100000000.0,
+  "rows": [
+    {
+      "trap_mhz": 2.7,
+      "is_nist": true,
+      "eps_m": 4.439821662486286e-19,
+      "theta": 0.007817916281703871,
+      "S": 3.056021879208227e-05,
+      "p_plus": 0.9999694407151063,
+      "N3sigma": 9637022278.862688,
+      "feasible_shot_noise": false,
+      "b_cal": 0.00047632868949992746,
+      "S_minus_bcal": -0.0004457684707078452,
+      "signal_exceeds_calibration": false,
+      "t_star_s": 10.050000000000008
+    },
+    {
+      "trap_mhz": 4.8,
+      "is_nist": true,
+      "eps_m": 7.893016288864508e-19,
+      "theta": 0.013898517834140214,
+      "S": 9.658750836815603e-05,
+      "p_plus": 0.9999034218198777,
+      "N3sigma": 964811628.2025355,
+      "feasible_shot_noise": false,
+      "b_cal": 0.00047632868949992746,
+      "S_minus_bcal": -0.00037974118113177143,
+      "signal_exceeds_calibration": false,
+      "t_star_s": 4.250000000000003
+    },
+    {
+      "trap_mhz": 7.5,
+      "is_nist": true,
+      "eps_m": 1.2332837951350793e-18,
+      "theta": 0.021716434115844084,
+      "S": 0.0002358202874696869,
+      "p_plus": 0.9997642353106271,
+      "N3sigma": 161876044.58178174,
+      "feasible_shot_noise": false,
+      "b_cal": 0.00047632868949992746,
+      "S_minus_bcal": -0.00024050840203024057,
+      "signal_exceeds_calibration": false,
+      "t_star_s": 1.9500000000000008
+    },
+    {
+      "trap_mhz": 20.0,
+      "is_nist": false,
+      "eps_m": 3.288756787026879e-18,
+      "theta": 0.05791049097558423,
+      "S": 0.0016777489807039275,
+      "p_plus": 0.9983250611462506,
+      "N3sigma": 3202702.2783457297,
+      "feasible_shot_noise": true,
+      "b_cal": 0.00047632868949992746,
+      "S_minus_bcal": 0.001201420291204,
+      "signal_exceeds_calibration": true,
+      "t_star_s": 1.0
+    }
+  ],
+  "checks": {
+    "theta_20MHz": 0.05791049097558423,
+    "theta_20MHz_expected": 0.05791049097558423,
+    "theta_dev": 0.0,
+    "S_20MHz": 0.0016777489807039275,
+    "S_20MHz_expected": 0.0016777489807,
+    "S_dev": 3.927630790045988e-15,
+    "pass_theta": true,
+    "pass_S": true,
+    "all_nist_infeasible": true,
+    "pass_nist_infeasible": true,
+    "ALL_PASS": true
+  }
+}

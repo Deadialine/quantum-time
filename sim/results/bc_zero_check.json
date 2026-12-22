@@ -1,0 +1,744 @@
+{
+ "config": {
+  "source": "robust_null.csv",
+  "n_expect": 72,
+  "certify_cell": "robust_null.certify_cell",
+  "dg": 0.0
+ },
+ "checks": {
+  "G1_row_contract": true,
+  "G2_monotonicity": true,
+  "G3_no_feasible_at_dg0_gh_pos": true,
+  "G4_max_gap_negative_gh_pos": true,
+  "G5_verdict_stability": true,
+  "n_rows": 72,
+  "max_gap_worst_dg0_gh_pos": -0.011133825301651634,
+  "max_gap_worst_dg5e-4_gh_pos": -0.012239429960907343,
+  "max_gap_worst_dg0_all": 0.02914622832256586,
+  "DG_zeroed": 0.0,
+  "DG_nominal": 0.0005,
+  "ALL_PASS": true
+ },
+ "rows": [
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011887170247721068,
+   "gap_worst_dg5e-4": -0.01236005114989585,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011772222128333523,
+   "gap_worst_dg5e-4": -0.012672983862053566,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011364048569356272,
+   "gap_worst_dg5e-4": -0.013309563032945976,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.010538868975475402,
+   "gap_worst_dg5e-4": -0.01358820664531113,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.01185019912632787,
+   "gap_worst_dg5e-4": -0.012323080028502652,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.0116271515578414,
+   "gap_worst_dg5e-4": -0.012527913291561443,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.010516897248548818,
+   "gap_worst_dg5e-4": -0.012462411712138521,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.00759386214512886,
+   "gap_worst_dg5e-4": -0.010643199814964588,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011680328113382765,
+   "gap_worst_dg5e-4": -0.012153209015557546,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.010960490178304902,
+   "gap_worst_dg5e-4": -0.011861251912024945,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.0066212888015885485,
+   "gap_worst_dg5e-4": -0.008566803265178252,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 10.0,
+   "gap_worst_dg0": 0.005945299722521891,
+   "gap_worst_dg5e-4": 0.002895962052686163,
+   "feas_cert_dg0": true,
+   "n_req_cert_dg0": 1000000
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011887961287396366,
+   "gap_worst_dg5e-4": -0.012360842189571147,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011781212634298918,
+   "gap_worst_dg5e-4": -0.012681974368018961,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011502542929371584,
+   "gap_worst_dg5e-4": -0.013448057392961288,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011186306945148994,
+   "gap_worst_dg5e-4": -0.014235644614984722,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.01186526892784185,
+   "gap_worst_dg5e-4": -0.012338149830016631,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011750243408493649,
+   "gap_worst_dg5e-4": -0.012651005142213692,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011540220756606934,
+   "gap_worst_dg5e-4": -0.013485735220196637,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011224090277790921,
+   "gap_worst_dg5e-4": -0.014273427947626649,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011840784817644764,
+   "gap_worst_dg5e-4": -0.012313665719819546,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011781153977674458,
+   "gap_worst_dg5e-4": -0.0126819157113945,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.01156122565533052,
+   "gap_worst_dg5e-4": -0.013506740118920224,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237324161697,
+   "gap_worst_dg5e-4": -0.014274574993997424,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 10.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011895788105198306,
+   "gap_worst_dg5e-4": -0.012368669007373087,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 10.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011806036452202531,
+   "gap_worst_dg5e-4": -0.012706798185922574,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 10.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.01156148085768155,
+   "gap_worst_dg5e-4": -0.013506995321271253,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 10.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237421559564,
+   "gap_worst_dg5e-4": -0.014274575091395292,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 23.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011895788105149567,
+   "gap_worst_dg5e-4": -0.012368669007324348,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 23.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011806036452202628,
+   "gap_worst_dg5e-4": -0.012706798185922671,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 23.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011561480857680828,
+   "gap_worst_dg5e-4": -0.013506995321270532,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 23.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237421558287,
+   "gap_worst_dg5e-4": -0.014274575091394015,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 50.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011895788105157602,
+   "gap_worst_dg5e-4": -0.012368669007332384,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 50.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011806036452195662,
+   "gap_worst_dg5e-4": -0.012706798185915705,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 50.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011561480857680717,
+   "gap_worst_dg5e-4": -0.01350699532127042,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-COM-2.7MHz",
+   "gh": 10.0,
+   "n0": 50.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237421559286,
+   "gap_worst_dg5e-4": -0.014274575091395014,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011875536892320002,
+   "gap_worst_dg5e-4": -0.012348417794494783,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011726575028398148,
+   "gap_worst_dg5e-4": -0.012627336762118191,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011097510519771675,
+   "gap_worst_dg5e-4": -0.013043024983361379,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 10.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.009612268036703897,
+   "gap_worst_dg5e-4": -0.012661605706539625,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011788656357804801,
+   "gap_worst_dg5e-4": -0.012261537259979582,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011385646205774314,
+   "gap_worst_dg5e-4": -0.012286407939494357,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.009106158934281905,
+   "gap_worst_dg5e-4": -0.011051673397871609,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 23.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.0026900814399208883,
+   "gap_worst_dg5e-4": -0.005739419109756616,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011389432948276018,
+   "gap_worst_dg5e-4": -0.0118623138504508,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.009818462661689939,
+   "gap_worst_dg5e-4": -0.010719224395409982,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 5.0,
+   "gap_worst_dg0": 6.174092047700475e-05,
+   "gap_worst_dg5e-4": -0.001883773543112699,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.0,
+   "n0": 50.0,
+   "t": 10.0,
+   "gap_worst_dg0": 0.02914622832256586,
+   "gap_worst_dg5e-4": 0.02609689065273013,
+   "feas_cert_dg0": true,
+   "n_req_cert_dg0": 30000
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011877395611414647,
+   "gap_worst_dg5e-4": -0.012350276513589428,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011747702712727306,
+   "gap_worst_dg5e-4": -0.01264846444644735,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011422999986242605,
+   "gap_worst_dg5e-4": -0.013368514449832308,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 10.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011133825301651634,
+   "gap_worst_dg5e-4": -0.014183162971487362,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011824070111482128,
+   "gap_worst_dg5e-4": -0.01229695101365691,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011674940416309093,
+   "gap_worst_dg5e-4": -0.012575702150029136,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011511573919635643,
+   "gap_worst_dg5e-4": -0.013457088383225346,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 23.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.01122255346209311,
+   "gap_worst_dg5e-4": -0.014271891131928838,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011766549058732562,
+   "gap_worst_dg5e-4": -0.012239429960907343,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.01174760953064781,
+   "gap_worst_dg5e-4": -0.012648371264367853,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011560884193968696,
+   "gap_worst_dg5e-4": -0.0135063986575584,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 0.05,
+   "n0": 50.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237197007354,
+   "gap_worst_dg5e-4": -0.014274574866843082,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 10.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011895721170684055,
+   "gap_worst_dg5e-4": -0.012368602072858836,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 10.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.0118060320616067,
+   "gap_worst_dg5e-4": -0.012706793795326743,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 10.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011561480839376581,
+   "gap_worst_dg5e-4": -0.013506995302966285,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 10.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237421520262,
+   "gap_worst_dg5e-4": -0.01427457509135599,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 23.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011895788101769451,
+   "gap_worst_dg5e-4": -0.012368669003944233,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 23.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.011806036439898457,
+   "gap_worst_dg5e-4": -0.0127067981736185,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 23.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011561480856072004,
+   "gap_worst_dg5e-4": -0.013506995319661708,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 23.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237421334577,
+   "gap_worst_dg5e-4": -0.014274575091170305,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 50.0,
+   "t": 1.0,
+   "gap_worst_dg0": -0.011895788064813187,
+   "gap_worst_dg5e-4": -0.012368668966987968,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 50.0,
+   "t": 2.0,
+   "gap_worst_dg0": -0.0118060364411363,
+   "gap_worst_dg5e-4": -0.012706798174856343,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 50.0,
+   "t": 5.0,
+   "gap_worst_dg0": -0.011561480856221301,
+   "gap_worst_dg5e-4": -0.013506995319811005,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  },
+  {
+   "mode": "NIST-STR-4.8MHz",
+   "gh": 1.0,
+   "n0": 50.0,
+   "t": 10.0,
+   "gap_worst_dg0": -0.011225237421349565,
+   "gap_worst_dg5e-4": -0.014274575091185293,
+   "feas_cert_dg0": false,
+   "n_req_cert_dg0": null
+  }
+ ]
+}

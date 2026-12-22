@@ -1,0 +1,14 @@
+{
+ "theta": 0.05791049097558423,
+ "Zp_zeng": -0.0016777489807039275,
+ "Zp_master": -0.0016777489807031486,
+ "dev_bright": 7.788908407135864e-16,
+ "Zm_zeng": 1.0,
+ "Zm_master": 1.0,
+ "dev_dark": 0.0,
+ "p_plus_bright": 0.9983250611462509,
+ "p_minus_dark": 0.0016749388537485308,
+ "pass_bright": true,
+ "pass_dark": true,
+ "ALL_PASS": true
+}

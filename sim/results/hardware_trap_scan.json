@@ -1,0 +1,30 @@
+{
+ "trap_sweep": [
+  {
+   "trap_mhz": 1.0,
+   "theta": 0.0028955245487792113,
+   "Z_zero_noise": -4.192037063968416e-06,
+   "separation": 4.192037063968416e-06,
+   "N3sigma": 512146374151.5185,
+   "feasible_zero_noise": false
+  },
+  {
+   "trap_mhz": 5.0,
+   "theta": 0.014477622743896058,
+   "Z_zero_noise": -0.0001048044410459858,
+   "separation": 0.0001048044410459858,
+   "N3sigma": 819461682.1427517,
+   "feasible_zero_noise": false
+  },
+  {
+   "trap_mhz": 20.0,
+   "theta": 0.05791049097558423,
+   "Z_zero_noise": -0.0016777489807039275,
+   "separation": 0.0016777489807039275,
+   "N3sigma": 3202702.2783457297,
+   "feasible_zero_noise": true
+  }
+ ],
+ "gh_star_20MHz": 0.14,
+ "cal_halfw": 0.00047632868949992746
+}

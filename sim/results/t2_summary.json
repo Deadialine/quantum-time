@@ -1,0 +1,26 @@
+{
+  "ground": {
+    "max_dev_quantum_vs_classical": 0.0
+  },
+  "squeezed_r2.26": {
+    "max_dev_quantum_vs_classical": 2.7987562351936702e-14
+  },
+  "coherent_alpha3": {
+    "max_dev_quantum_vs_classical": 1.1226435567921847e-15
+  },
+  "fock_superposition_0_10": {
+    "max_dev_quantum_vs_classical": 2.237726045655905e-16
+  },
+  "thermal_nbar0.5": {
+    "max_dev_quantum_vs_classical": 0.0
+  },
+  "thermal_nbar5": {
+    "max_dev_quantum_vs_classical": 0.0
+  },
+  "fock_mixture": {
+    "max_dev_quantum_vs_classical": 0.0
+  },
+  "machine_precision_threshold": 1e-12,
+  "all_classically_simulable": true,
+  "continuum_match_note": "The classical model's 2rho_eg is the characteristic function of the proper-time label distribution P(tau); the quantum reduced coherence IS that same characteristic function (the e-block propagator is diagonal in the Fock basis). Hence the match is exact for ANY measure, discrete or continuous \u2014 the level-1 signal lies in CPTH by construction (Zeng Prop.1-2)."
+}

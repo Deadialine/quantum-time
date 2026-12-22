@@ -1,0 +1,124 @@
+{
+  "checks": {
+    "g1_max_spread": 0.0,
+    "g1_pass": true,
+    "g2_trunc_and_feasible": 0,
+    "g2_trunc_limited_count": 6,
+    "g2_feasible_count": 27,
+    "g2_pass": true,
+    "g3_measured_count": 24,
+    "g3_measured_max_sep": 6.727088898428324e-08,
+    "g3_pass": true,
+    "g4_stress_n_intended": 125.0,
+    "g4_stress_n_truncated": 29.47372939464191,
+    "g4_stress_min_eig": 0.0010654744041122264,
+    "g4_stress_trace": 0.9999999999999951,
+    "g4_stress_p_plus": 0.016686211319250712,
+    "g4_stress_Z_plus": -0.38430280323571653,
+    "g4_stress_finite": true,
+    "g4_stress_physical": true,
+    "g4_stress_cutoff_insufficient": true,
+    "g4_pass": true,
+    "g5_max_dev_vs_scan": 0.0,
+    "g5_pass": true,
+    "ALL_PASS": true
+  },
+  "f_com": 0.5369765743562017,
+  "n_fock": 60,
+  "conv_tol": 1e-09,
+  "sep_match_tol": 1e-12,
+  "cells": [
+    {
+      "cell": "n0=50,t=10",
+      "n0": 50,
+      "t": 10.0,
+      "seps": [
+        0.01725682125033451,
+        0.01725682125033451,
+        0.01725682125033451
+      ],
+      "spread": 0.0,
+      "converged": true,
+      "n60_sep": 0.01725682125033451,
+      "per_n": [
+        {
+          "N": 60,
+          "n_intended": 25.0,
+          "sep": 0.01725682125033451,
+          "Zq": -0.40155962448604937,
+          "pq": 0.9841688452888716,
+          "combined_ok": true
+        },
+        {
+          "N": 90,
+          "n_intended": 25.0,
+          "sep": 0.01725682125033451,
+          "Zq": -0.40155962448604937,
+          "pq": 0.9841688452888716,
+          "combined_ok": true
+        },
+        {
+          "N": 120,
+          "n_intended": 25.0,
+          "sep": 0.01725682125033451,
+          "Zq": -0.40155962448604937,
+          "pq": 0.9841688452888716,
+          "combined_ok": true
+        }
+      ]
+    },
+    {
+      "cell": "n0=23,t=10",
+      "n0": 23,
+      "t": 10.0,
+      "seps": [
+        0.003649623393399082,
+        0.003649623393399082,
+        0.003649623393399082
+      ],
+      "spread": 0.0,
+      "converged": true,
+      "n60_sep": 0.003649623393399082,
+      "per_n": [
+        {
+          "N": 60,
+          "n_intended": 11.5,
+          "sep": 0.003649623393399082,
+          "Zq": -0.38795242662911394,
+          "pq": 0.9966136466152256,
+          "combined_ok": true
+        },
+        {
+          "N": 90,
+          "n_intended": 11.5,
+          "sep": 0.003649623393399082,
+          "Zq": -0.38795242662911394,
+          "pq": 0.9966136466152256,
+          "combined_ok": true
+        },
+        {
+          "N": 120,
+          "n_intended": 11.5,
+          "sep": 0.003649623393399082,
+          "Zq": -0.38795242662911394,
+          "pq": 0.9966136466152256,
+          "combined_ok": true
+        }
+      ]
+    }
+  ],
+  "config": {
+    "feasible_cells": [
+      [
+        50,
+        10.0
+      ],
+      [
+        23,
+        10.0
+      ]
+    ],
+    "trap_mhz": 2.7,
+    "scan_csv": "nist_joint_scan_corrected.csv"
+  }
+}
